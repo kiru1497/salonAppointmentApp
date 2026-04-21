@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign Up</title>
+    <link href="../css/output.css" rel="stylesheet" />
+  </head>
+
+  <body class="h-screen flex">
+    <!-- LEFT SIDE -->
+    <div class="w-1/2 flex items-center justify-center bg-white">
+      <div class="w-[400px]">
+        <h1 class="text-2xl font-semibold mb-2">Create your account</h1>
+        <p class="text-gray-500 mb-6">Sign up to book appointments</p>
+
+        <form id="signupForm" class="flex flex-col gap-4">
+          <input
+            id="name"
+            type="text"
+            placeholder="Name"
+            class="border p-3 rounded"
+          />
+
+          <input
+            id="email"
+            type="email"
+            placeholder="Email"
+            class="border p-3 rounded"
+          />
+
+          <input
+            id="phone"
+            type="text"
+            placeholder="Phone"
+            class="border p-3 rounded"
+          />
+
+          <input
+            id="password"
+            type="password"
+            placeholder="Password"
+            class="border p-3 rounded"
+          />
+
+          <input
+            id="confirmPassword"
+            type="password"
+            placeholder="Confirm Password"
+            class="border p-3 rounded"
+          />
+
+          <label class="flex items-center gap-2 text-sm">
+            <input id="terms" type="checkbox" />
+            I agree to Terms & Conditions
+          </label>
+
+          <button
+            type="submit"
+            class="bg-black text-white py-3 rounded hover:opacity-90"
+          >
+            Sign Up
+          </button>
+        </form>
+
+        <p class="mt-4 text-sm">
+          Already have an account?
+          <a href="login.html" class="text-blue-600">Login</a>
+        </p>
+
+        <p id="error" class="text-red-500 text-sm mt-2"></p>
+      </div>
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div class="w-1/2 hidden md:block">
+      <img
+        src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9"
+        class="h-full w-full object-cover"
+      />
+    </div>
+
+    <script src="../js/signup.js"></script>
+  </body>
+</html>
